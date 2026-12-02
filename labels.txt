@@ -1,0 +1,13 @@
+0 Moneda de 50 centavos
+1 Moneda de 1 peso
+2 Moneda de 2 pesos
+3 Moneda de 5 pesos
+4 Moneda de 10 pesos
+5 Billete de 20 pesos
+6 Billete de 50 pesos
+7 Billete de 100 pesos
+8 Billete de 200 pesos
+9 Billete de 500 pesos
+10 Billete de 1000 pesos
+11 Adverso de la Moneda voltea para conocer su valor
+12 Objeto Desconocido
